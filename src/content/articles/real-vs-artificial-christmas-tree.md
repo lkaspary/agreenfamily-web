@@ -66,7 +66,7 @@ Three habits make the difference:
 
 ## What we're doing this year
 
-We went with a real tree this year, picked out on Black Friday. It came from a local farmers market store that is open in the summer and reopens this time of year to sell Christmas trees, so it's about as close to home as a real tree gets. [ADD: our plan for the tree in January. One honest sentence.]
+We went with a real tree this year, picked out on Black Friday. It came from a local farmers market store that is open in the summer and reopens this time of year to sell Christmas trees, so it's about as close to home as a real tree gets. In January it goes out with our compostable pickup, which takes trees after Christmas, and our local Boy Scout troop collects them too, so it has two ways out and neither one is the landfill.
 
 ## The takeaway
 
