@@ -66,7 +66,7 @@ Three habits make the difference:
 
 ## What we're doing this year
 
-We went with a real tree this year, picked out on Black Friday. [ADD: where it came from, and our plan for it in January. One honest sentence or two.]
+We went with a real tree this year, picked out on Black Friday. It came from a local farmers market store that is open in the summer and reopens this time of year to sell Christmas trees, so it's about as close to home as a real tree gets. [ADD: our plan for the tree in January. One honest sentence.]
 
 ## The takeaway
 
