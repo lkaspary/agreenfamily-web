@@ -1,13 +1,13 @@
 ---
 title: "Real or Artificial Christmas Tree? What Actually Matters for the Planet"
 description: "The real-vs-fake debate has a surprising answer: the biggest difference isn't which tree you buy, it's what you do with it afterward. Here's what the research says."
-date: 2026-11-30
+date: 2026-11-27
 author: "A Green Family"
 tags: ["holidays", "recycling", "home"]
 image: "/images/real-vs-artificial-christmas-tree.jpg"
-imageAlt: "A small decorated Christmas tree in a cozy living room with warm lights"
+imageAlt: "Two scenes side by side: an artificial Christmas tree in a plain cardboard box in a store aisle, and a decorated real tree in a cozy living room"
 featured: false
-draft: true
+draft: false
 actionSteps:
   - "If you already own an artificial tree, keep using it. Its footprint was spent when it was made, and every extra year makes it a better choice."
   - "If you buy a real tree, buy it close to home and plan its ending before you buy it: curbside tree recycling, a drop-off site, or chipping for mulch."
@@ -80,14 +80,3 @@ Don't lose sleep over real versus artificial. Keep an artificial tree for as man
 - NPR via MPR News, [Potted Christmas tree rentals](https://www.mprnews.org/story/2022/12/13/npr-christmas-tree-potted-rentals-environmentally-friendly), 2022
 - King County, [Tree-cycling](https://kingcounty.gov/en/dept/dnrp/waste-services/garbage-recycling-compost/services/recycling/tree-cycling)
 - King County, [Holiday waste tips](https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/news-events/news/holiday-waste-tips)
-
----
-
-## Notes for Leandro (delete before publishing)
-- **Draft status:** `draft: true` in the frontmatter. Fill the two `[ADD: ...]` spots, add the hero image, set `draft: false`, then publish.
-- **Hero image (required by your checklist):** generate in Gemini with the prompt below, save as `public/images/real-vs-artificial-christmas-tree.jpg`, ideally cropped to about 2.6:1 like the packaging hero.
-  > A warm, editorial flat-lay or interior photo of a small decorated Christmas tree in a cozy living room, soft natural window light, cream (#FAF7F2) walls, forest green (#3D6B4F) and gold (#C4A96A) accents, simple handmade or wooden ornaments, no brand names or text. Calm, family-friendly sustainability magazine style. 16:9 landscape, with some empty space around the tree.
-- **Check before publishing:** the King County details above are general. Look up your own city's tree pickup dates (Kenmore's hauler) and update the paragraph or link to them.
-- **Source quality:** the 4.7-year figure comes from an industry-commissioned study, and the Carbon Trust figures are quoted through secondary sources. I couldn't open the original reports, so I attributed them that way.
-- **Affiliate links:** none, in keeping with your habits-first rules.
-- **Reel idea:** "Real vs. artificial: the number that matters is how long you keep it", with 3 text cards (40 / 16 / 3.5 kg) and an end card.
