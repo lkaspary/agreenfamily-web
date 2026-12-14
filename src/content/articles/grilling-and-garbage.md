@@ -8,6 +8,19 @@ image: "/images/grilling-and-garbage-hero.jpg"
 imageAlt: "Backyard grill at golden hour with chicken, corn and vegetable skewers, a Dutch oven of slow-cooked beef, a pitcher of lemonade, and a small green bin on the deck."
 featured: false
 draft: false
+affiliateProducts:
+  - name: "Tramontina Enameled Cast Iron Dutch Oven, 5.5 qt"
+    url: "https://link.amazon/B08XgdAnU"
+    store: "amazon"
+    description: "The Dutch oven I use for slow-cooked beef, and for baking sourdough"
+  - name: "WELLIFE Airtight Glass Jars"
+    url: "https://link.amazon/B00RYYfnL"
+    store: "amazon"
+    description: "Glass jars for sous vide recipes and marinating without plastic"
+  - name: "Stasher Reusable Silicone Bag"
+    url: "https://link.amazon/B0ec8NH2s"
+    store: "amazon"
+    description: "A reusable, sous-vide-rated bag instead of single-use zip bags"
 ---
 
 Grilling is our Sunday meal. It's the one time in the week when everyone ends up around the same table, and it's a tradition I wouldn't trade.
@@ -66,8 +79,8 @@ My takeaway: the science isn't settled, and I'm not saying a single plastic bag 
 
 Lower-waste options I'm still working through:
 
-- <a href="https://link.amazon/B00RYYfnL" target="_blank" rel="sponsored noopener">Glass mason jars</a> for some recipes. Glass is the most inert choice.
-- <a href="https://link.amazon/B0ec8NH2s" target="_blank" rel="sponsored noopener">Reusable silicone bags</a> (Stasher and Anova both make sous-vide-rated versions). They replace many disposable bags, but silicone has been studied less, so glass or stainless is the more cautious choice for hot food.
+- Glass mason jars for some recipes. Glass is the most inert choice.
+- Reusable silicone bags (Stasher and Anova both make sous-vide-rated versions). They replace many disposable bags, but silicone has been studied less, so glass or stainless is the more cautious choice for hot food.
 - Skip the bag and use a covered pot, oven or slow cooker.
 
 ## The slow cooker: liners
@@ -111,8 +124,6 @@ On the grill, that adds up: one estimate found that swapping beef burgers for ch
 - No slow cooker liners
 - Fewer small meat packages
 - More chicken, and more vegetables next to the meat on Sundays
-
-<a href="https://link.amazon/B08XgdAnU" target="_blank" rel="sponsored noopener">The Dutch oven I use</a>
 
 ## Your turn
 
