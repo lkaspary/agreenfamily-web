@@ -102,8 +102,8 @@ affiliateProducts:
 ### Affiliate link rules (since Oct 2026)
 
 - **Amazon only.** No Walmart links until the Walmart affiliate application is approved.
-- **At most 2 products per article**, listed in `affiliateProducts`. Articles that recommend nothing have no list.
-- **No affiliate links in the article text.** Products live only in the "What we use" box at the end. The text can name something we actually use, plainly and once, but never links to it.
+- **At most 2 products per article** in the `affiliateProducts` box, and only a few inline links. Articles that recommend nothing have no list.
+- **Inline affiliate links are allowed (since Dec 2026).** Put the link on the product name as natural link text, never a raw URL, using `<a href="..." target="_blank" rel="sponsored noopener">product name</a>`. Link only products we actually own and use, at most once each per article. The "What we use" box (`affiliateProducts`) stays available for articles that want it. If the owner hasn't supplied a link yet, leave the product unlinked; never guess a URL.
 - Links must carry the `agreenfamily-20` tag (amazon.com `?tag=` links or amzn.to short links).
 - **Non-affiliate brands we like** (e.g. Full Leaf Tea Company, where we have no affiliate deal) can be linked to their own site in the text, with a short note that we don't earn a commission from them. Never add an affiliate tag to these.
 
