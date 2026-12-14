@@ -4,6 +4,8 @@ description: "Sunday grilling is our family tradition. Here's what happens to th
 date: 2026-12-13
 author: "A Green Family"
 tags: ["kitchen", "grilling", "recycling", "plastic"]
+image: "/images/grilling-and-garbage-hero.jpg"
+imageAlt: "Backyard grill at golden hour with chicken, corn and vegetable skewers, a Dutch oven of slow-cooked beef, a pitcher of lemonade, and a small green bin on the deck."
 featured: false
 draft: false
 ---
@@ -30,6 +32,8 @@ Yes, and this is the good news. Aluminum can be recycled over and over without l
 - Ball it up. Small scraps get lost in sorting machinery. Guidance varies, from a tennis-ball size up to a fist-size (3 inches) ball, so check your local program. Saving scraps into one bigger ball works.
 - Clean foil trays and pans can often go in too, if your program accepts them.
 - Greasy, baked-on foil usually goes in the trash. That's the problem with my Sunday beef. Foil that's been wrapped around meat and its juices is rarely clean enough. Some programs are more flexible than others, so it's worth a quick check of your local rules.
+
+![A hand holding a clean, crumpled ball of aluminum foil over a blue recycling bin in a backyard with a grill behind it.](/images/grilling-and-garbage-foil-ball.jpg)
 
 ## What I'm doing about the beef foil
 
